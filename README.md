@@ -1,6 +1,6 @@
 # `firefox-tabs-to-gmail`
 
-Dumps all open (unpinned) Firefox tabs into emails to myself. It's not going to be public, it's for my personal use only.
+Dumps all open (unpinned) Firefox tabs into emails to myself. It's pretty specific, but it's for my personal use only.
 
 Firefox runs on Wayland (Hyprland). The email target is Gmail.com.
 
