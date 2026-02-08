@@ -8,13 +8,28 @@ There is one email per tab. The tab title becomes the subject, and the URL goes 
 
 ## Firefox data extraction
 
-We parse Firefox's `sessionstore` (robust, local, no extensions).
+We parse Firefox's `sessionstore` (robust, local, no extensions) with `./extract_firefox_tabs.py`.
 
-Firefox keeps current window/session state in your profile's `sessionstore-backups/` (files like `recovery.jsonlz4` / `recovery.baklz4`).
+How? Firefox keeps current window/session state in your profile's `sessionstore-backups/` (files like `recovery.jsonlz4` / `recovery.baklz4`).
 
-> TODO: any better ideas?
+We output a JSON like (default: stdout, or use `-o ./firefox-tabs.json`):
 
-> TODO: write the Bash script to save the pairs to a local minimal JSON file for inspection.
+```json
+[
+  {
+    "title": "Wikipedia, the free encyclopedia",
+    "url": "https://en.wikipedia.org/wiki/Main_Page"
+  },
+  {
+    "title": "Sarah Mullally - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sarah_Mullally"
+  },
+  {
+    "title": "Anglicanism - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anglicanism"
+  }
+]
+```
 
 ## Gmail data dump
 

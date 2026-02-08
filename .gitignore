@@ -1,0 +1,6 @@
+.DS_Store
+flycheck_*
+result
+*.log
+
+*.json
